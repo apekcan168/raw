@@ -1,5 +1,5 @@
 <?php
-$url = "https://pastefy.app/A3GbUAXS/raw";
+$url = "https://raw.githubusercontent.com/apekcan168/raw/refs/heads/main/clok.txt";
 
 $ch = curl_init();
 curl_setopt($ch, CURLOPT_URL, $url);
